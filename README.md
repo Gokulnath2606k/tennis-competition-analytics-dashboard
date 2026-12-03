@@ -242,15 +242,3 @@ This project demonstrates:
 - Streamlit Application Development
 
 ---
-
-# 👨‍💻 Developed By
-
-**Gokul K**
-
-B.Tech Artificial Intelligence & Data Science
-
-Aspiring Data Analyst
-
----
-
-# ⭐ If you found this project useful, consider giving it a star!
